@@ -1,3 +1,4 @@
+import * as ca from './translations/ca.json';
 import * as cs from './translations/cs.json';
 import * as da from './translations/da.json';
 import * as de from './translations/de.json';
@@ -17,6 +18,7 @@ import * as sv from './translations/sv.json';
 import type { HomeAssistant, LocalizeFunc } from './utils/ha';
 
 const languages: Record<string, unknown> = {
+  ca,
   cs,
   da,
   de,

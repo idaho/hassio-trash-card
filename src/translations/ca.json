@@ -1,0 +1,139 @@
+{
+    "editor": {
+        "form": {
+            "color_picker": {
+                "values": {
+                    "default": "Color predeterminat"
+                }
+            },
+            "day_style": {
+                "title": "Mostra la data de l'esdeveniment com a",
+                "values": {
+                    "default": "Data",
+                    "counter": "Dies restants",
+                    "weekday": "Dia de la setmana",
+                    "custom": "Format de data personalitzat"
+                }
+            },
+            "day_style_format": {
+                "title": "Format de data personalitzat",
+                "helper": "Defineix el teu propi format de data. (dd = dia amb 0 inicial, d = dia, MM = mes amb 0 inicial, M = mes, yy = any curt, yyyy = any llarg) P. ex. dd.MM.yyyy = 03.04.2024, mentre que d.M.yy = 3.4.24."
+            },
+            "card_style": {
+                "title": "Mostra com a",
+                "values": {
+                    "card": "Targeta estàndard",
+                    "chip": "Targeta xip",
+                    "icon": "Icona"
+                }
+            },
+            "alignment_style": {
+                "title": "Alineació",
+                "values": {
+                    "left": "Esquerra",
+                    "center": "Centrat",
+                    "right": "Dreta",
+                    "space": "Espaiat"
+                }
+            },
+            "color_mode": {
+                "title": "Aplica el color a",
+                "values": {
+                    "background": "Fons",
+                    "icon": "Icona"
+                }
+            },
+            "layout_picker": {
+                "values": {
+                    "default": "Disposició predeterminada",
+                    "vertical": "Disposició vertical",
+                    "horizontal": "Disposició horitzontal"
+                }
+            },
+            "tabs": {
+                "settings": "Configuració",
+                "appearance": "Aparença",
+                "patterns": "Patrons"
+            },
+            "refresh_rate": {
+                "title": "Interval d'actualització",
+                "helper": "Comprova si hi ha canvis al calendari cada x minuts"
+            },
+            "location": {
+                "title": "Ubicació",
+                "helper": "Filtra els esdeveniments segons la ubicació indicada; si no se n'indica cap, s'utilitzaran tots."
+            },
+            "only_all_day_events": {
+                "title": "Només esdeveniments de tot el dia",
+                "helper": "Si només vols utilitzar entrades de tot el dia, activa aquesta opció; en cas contrari, s'utilitzaran totes les entrades."
+            }
+        },
+        "card": {
+            "generic": {
+                "icon_color": "Color de la icona",
+                "layout": "Disposició",
+                "fill_container": "Omple el contenidor",
+                "next_days": "Dies en el futur",
+                "filter_events": "Filtra els esdeveniments per patrons",
+                "drop_todayevents_from": "A partir de quina hora amagar els esdeveniments de tot el dia",
+                "full_size": "Targeta sense marges",
+                "use_summary": "Resum de l'esdeveniment en lloc de l'etiqueta",
+                "hide_time_range": "Amaga l'hora",
+                "event_grouping": "Mostra només el proper esdeveniment per patró",
+                "icon_size": "Mida de la icona",
+                "with_label": "Mostra l'etiqueta"
+            },
+            "trash": {
+                "pattern": {
+                    "title": "Edita el patró",
+                    "edit": "Edita",
+                    "delete": "Elimina",
+                    "create": "Crea un nou patró",
+                    "new_custom_label": "Nou patró",
+                    "type": {
+                        "organic": "Orgànica",
+                        "paper": "Paper",
+                        "recycle": "Reciclatge",
+                        "waste": "Rebuig",
+                        "others": "Altres"
+                    },
+                    "fields": {
+                        "label": "Etiqueta",
+                        "color": "Color",
+                        "icon": "Icona",
+                        "pattern": "Patró de detecció",
+                        "pattern_exact": "Utilitza el patró exacte",
+                        "pattern_exact_description": "Utilitza el patró com a terme de cerca, que ha de ser 100% idèntic a la descripció de l'esdeveniment del calendari. La cerca no distingeix entre majúscules i minúscules.",
+                        "picture_url": "URL de la imatge",
+                        "picture_url_description": "Si s'especifica un URL d'imatge, es mostrarà la imatge corresponent en lloc de la icona. Desa una imatge a la carpeta `/config/www` i utilitza `/local/[nom_fitxer]`."
+                    }
+                }
+            }
+        }
+    },
+    "card": {
+        "not_found": {
+            "title": "No s'han definit entitats",
+            "description": "Selecciona almenys una entitat de calendari perquè TrashCard funcioni."
+        },
+        "empty": {
+            "description": "Actualment no s'ha trobat cap esdeveniment. Aquest missatge només és visible durant l'edició."
+        },
+        "trash": {
+            "today": "Avui",
+            "tomorrow": "Demà",
+            "day": "<DAY>",
+            "today_from_till": "Avui\nde <START> a <END>",
+            "tomorrow_from_till": "Demà\nde <START> a <END>",
+            "day_from_till": "<DAY>\nde <START> a <END>",
+            "daysleft": "D'aquí a <DAYS> dia",
+            "daysleft_more": "D'aquí a <DAYS> dies",
+            "daysleft_from_till": "D'aquí a <DAYS> dia\nde <START> a <END>",
+            "daysleft_more_from_till": "D'aquí a <DAYS> dies\nde <START> a <END>",
+            "daysleftend": "Acaba d'aquí a <DAYS> dia",
+            "daysleftend_more": "Acaba d'aquí a <DAYS> dies",
+            "daysleftend_till": "Acaba d'aquí a <DAYS> dia\na les <END>",
+            "daysleftend_more_till": "Acaba d'aquí a <DAYS> dies\na les <END>"
+        }
+    }
+}
