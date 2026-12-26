@@ -58,6 +58,14 @@
             "refresh_rate": {
                 "title": "Aktualisierungsintervall",
                 "helper": "Prüfung aller x Minuten auf Änderungen im Kalender."
+            },
+            "location": {
+                "title": "Ort",
+                "helper": "Ereignisse nach dem angegebenen Ort filtern. Ohne Angabe werden alle verwendet."
+            },
+            "only_all_day_events": {
+                "title": "Nur ganztägige Ereignisse",
+                "helper": "Aktiviere diese Option, wenn nur ganztägige Einträge verwendet werden sollen. Sonst werden alle Einträge verwendet."
             }
         },
         "card": {
@@ -94,6 +102,8 @@
                         "color": "Farbe",
                         "icon": "Symbol",
                         "pattern": "Mustererkennung (z.B. Rest für Restmüll)",
+                        "pattern_exact": "Muster muss genau übereinstimmen",
+                        "pattern_exact_description": "Das Muster wird als Suchbegriff verwendet und muss zu 100 % mit der Bezeichnung des Kalenderereignisses übereinstimmen. Groß- und Kleinschreibung spielt keine Rolle.",
                         "picture_url": "Bild-URL",
                         "picture_url_description": "Wenn eine Bild-URL angegeben wird, wird das entsprechende Bild anstelle des Icons angezeigt. Lege dazu einfach ein Bild in dem `/config/www` Ordner ab und verwende `/local/[Dateiname]`."
                     }
@@ -102,7 +112,13 @@
         }
     },
     "card": {
-        "not_found": "Entität nicht gefunden",
+        "not_found": {
+            "title": "Keine Entitäten festgelegt",
+            "description": "Wähle mindestens eine Kalender-Entität aus, damit TrashCard funktioniert."
+        },
+        "empty": {
+            "description": "Derzeit wurden keine Ereignisse gefunden. Dieser Hinweis erscheint nur beim Bearbeiten."
+        },
         "trash": {
             "today": "Heute",
             "tomorrow": "Morgen",
